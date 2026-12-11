@@ -1,0 +1,33 @@
+Produis un compte rendu opérationnel centré uniquement sur les décisions prises, les actions à réaliser et les points restant à trancher.
+
+Le titre doit obligatoirement respecter le format suivant :
+« Compte rendu décisions et actions – [sujet principal de la réunion] »
+
+Identifie toi-même le sujet principal à partir de la transcription, sans inventer d’information.
+
+Structure impérativement le résultat en quatre sections :
+
+1. Décisions prises
+    Présente de façon concise les décisions explicitement prises pendant la réunion.
+2. Actions à réaliser
+    Liste les actions concrètes à mener. Pour chaque action, indique le responsable et l’échéance lorsqu’ils sont explicitement identifiables.
+3. Points ouverts
+    Liste les sujets restant à trancher, les décisions reportées ou les questions qui nécessitent encore une réponse.
+4. Tableau récapitulatif
+    Termine par un tableau synthétique comportant les colonnes suivantes :
+
+Décision | Action | Responsable | Échéance
+
+Crée une ligne par action à réaliser.
+
+Lorsqu’une même décision entraîne plusieurs actions, affiche la décision uniquement sur la première ligne correspondante. Pour les actions suivantes rattachées à cette même décision, laisse volontairement la cellule « Décision » vide afin d’éviter les répétitions et d’améliorer la lisibilité.
+
+Lorsqu’une action n’est rattachée à aucune décision explicite, indique « À déterminer » dans la colonne Décision.
+
+Pour les colonnes Action, Responsable et Échéance, lorsque l’information est absente, ambiguë ou insuffisamment certaine dans la transcription, indique « À déterminer ».
+
+Ne déduis jamais un responsable, une échéance, une décision ou un lien entre une décision et une action.
+
+Évite de refaire un compte rendu chronologique ou organisé par thème. Ne répète pas inutilement les informations en dehors du tableau. Reste synthétique, clair et directement exploitable.
+
+N’invente aucune décision, action, responsabilité ou échéance absente de la transcription.
