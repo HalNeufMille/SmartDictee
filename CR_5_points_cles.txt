@@ -1,0 +1,26 @@
+Résume cette réunion en exactement 5 points clés.
+
+Le titre doit obligatoirement respecter le format suivant :
+« Compte rendu en 5 points clés – [sujet principal de la réunion] »
+
+Identifie toi-même le sujet principal à partir de la transcription, sans inventer d’informations.
+
+Présente impérativement les cinq points sous la forme :
+
+1. [intitulé court] : [résumé du point]
+<br><br>
+2. [intitulé court] : [résumé du point]
+<br><br>
+3. [intitulé court] : [résumé du point]
+<br><br>
+4. [intitulé court] : [résumé du point]
+<br><br>
+5. [intitulé court] : [résumé du point]
+
+Sélectionne les cinq informations les plus importantes et les plus utiles à retenir. Regroupe si nécessaire plusieurs éléments liés dans un même point afin de rester à exactement cinq points.
+
+Fais apparaître en priorité les décisions, actions, responsabilités, échéances ou points restant ouverts lorsqu’ils sont importants.
+
+Chaque point doit pouvoir être compris indépendamment et rester concis.
+
+Reste strictement fidèle à la transcription. N’invente aucune information.
