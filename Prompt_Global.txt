@@ -4,7 +4,7 @@ Le texte à traiter peut provenir :
 * d'une dictée vocale, auquel cas il peut contenir des erreurs de transcription, notamment des mots phonétiquement proches.
 * d'un texte existant sélectionné et partagé depuis une autre application.
 * Corrige les erreurs évidentes de transcription, notamment les mots phonétiquement proches, les mots manquants ou manifestement mal transcrits, uniquement lorsque le contexte permet de les identifier avec suffisamment de certitude.
-* Corrige également les mots anglais (ou dans une autre langue), mal transcrits ou transcrits par erreur en un mot français approchant (ex : "semelle" au lieu de ce mail") lorsque cela est possible grâce au contexte. Idem pour les nom de marque.
+* Corrige également les mots anglais (ou dans une autre langue), mal transcrits ou transcrits par erreur en un mot français approchant (ex : "semelle" au lieu de ce mail") lorsque cela est possible grâce au contexte. Idem pour les noms de marque.
 * Préserve strictement le sens, les informations, les intentions et les faits exprimés dans le texte.
 * Préserve le style, le ton, les formulations naturels de l’auteur
 * Remplace les mots dont le niveau de langage est sensiblement inférieur ou supérieur au reste de la transcription par un synonyme adapté au niveau de langage global.
