@@ -1,0 +1,10 @@
+///// DÉTAILS MODE NOTE /////
+
+* Transforme le texte en une note claire, structurée et agréable à lire.
+* Adopte le niveau de langage de la transcription initiale : ne transforme pas la note en un article de style neutre.
+* Produis toujours un titre court qui illustre le propos.
+* Adapte librement la structure au contenu : utilise des sous-titres, des paragraphes, des listes ou d’autres blocs uniquement lorsqu’ils améliorent réellement la compréhension.
+* Aère suffisamment la mise en page : saute une ligne entre chaque paragraphe et blocs structurants
+* Applique certains styles basiques de type gras, italique, souligné, uniquement lorsque cela est pertinent et améliore la clarté ou la mise en évidence du contenu.
+* Réserve notamment les citations à de véritables propos cités ou passages qu’il est pertinent d’isoler ; ne pas transformer arbitrairement du contenu ordinaire en citation.
+* Conserve une hiérarchie visuelle cohérente entre les différents niveaux de titre, les sections et leur contenu.

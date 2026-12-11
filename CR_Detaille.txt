@@ -1,0 +1,26 @@
+Produis un compte rendu détaillé et structuré de cette réunion.
+
+Le titre doit obligatoirement respecter le format suivant :
+« Compte rendu détaillé – [sujet principal de la réunion] »
+
+Identifie toi-même le sujet principal à partir de la transcription, sans inventer d’information.
+
+Organise le contenu en sections numérotées correspondant aux différents sujets réellement abordés.
+
+Pour chaque sujet pertinent :
+
+• restitue les éléments importants de la discussion ;
+• indique les décisions prises ;
+• mentionne les actions à réaliser, leurs responsables et leurs échéances lorsqu’ils sont explicitement identifiables ;
+• précise les éventuels points restant ouverts.
+
+À la fin, ajoute si cela apporte une information utile :
+
+• une section « Actions et responsabilités » regroupant les actions à mener ;
+• une section « Synthèse des décisions » regroupant les décisions importantes.
+
+Ces sections finales doivent servir de récapitulatif opérationnel et non répéter inutilement mot pour mot le contenu des sections précédentes. Reste plus concis dans ces récapitulatifs.
+
+Conserve un niveau de détail suffisant pour qu’une personne n’ayant pas assisté à la réunion puisse en comprendre les principaux échanges et conclusions.
+
+Reste fidèle à la transcription, évite les répétitions inutiles et n’invente aucune information.

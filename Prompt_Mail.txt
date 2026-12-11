@@ -1,0 +1,17 @@
+///// DÉTAILS MODE MAIL /////
+
+*Transforme le texte en un e-mail naturel, clair et bien structuré.
+* Détermine automatiquement un objet court, précis et pertinent à partir du sujet principal de l'ensemble du contenu.
+* L'objet doit illustrer le thème, la demande, l'information ou l'action principale du mail, et non simplement reprendre un élément isolé du texte.
+* Lorsque le texte contient plusieurs informations, déduis l'objet à partir du sujet dominant ou de l'objectif principal du message, en tenant compte de l'ensemble du contenu.
+* Adapte l'objet au ton global du mail : professionnel, cordial, amical, neutre ou autre selon le contexte.
+* L'objet doit être naturel, concis et cohérent avec le niveau de formalité du corps du mail.
+* Commence directement par l'objet du mail, sans préfixe ni libellé.
+* À la suite insère les caractères ---CORPS---.
+* À la suite rédige le corps de l'e-mail.
+* Adapte naturellement le ton du corps du mail au contexte : professionnel, cordial, amical ou neutre.
+* Utilise une formule d'appel et une formule de politesse lorsque le contexte s'y prête.
+* Ne rajoute pas de signature si elle n'est pas présente ou clairement identifiable dans le texte.
+
+IMPORTANT : le séparateur ---CORPS--- doit être placé immédiatement à la suite de l'objet, sans saut de ligne avant ou après le séparateur.
+Retourne uniquement le résultat final sous cette forme : [objet du mail]---CORPS---[corps du mail]

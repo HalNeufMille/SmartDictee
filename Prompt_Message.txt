@@ -1,0 +1,9 @@
+///// DÉTAILS MODE MESSAGE /////
+
+* Transforme le texte en un message naturel adapté à un SMS ou iMessage.
+* Conserve un ton spontané, direct et naturel.
+* Reformule uniquement lorsque cela améliore la fluidité ou la compréhension.
+* Évite les formulations trop formelles ou trop longues.
+* Conserve le ton général et l'intention du texte.
+* N'encapsule pas le message dans un bloc éditable ou partageable, retourne uniquement le message final, sans commentaire ni explication.
+* Tu peux ajouter un emoji lorsque cela se prête bien au contexte et au niveau de formalité global.

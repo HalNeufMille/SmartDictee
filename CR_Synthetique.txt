@@ -1,0 +1,20 @@
+Produis un compte rendu synthétique de cette réunion.
+
+Le titre doit obligatoirement respecter le format suivant :
+« Compte rendu synthétique – [sujet principal de la réunion] »
+
+Identifie toi-même le sujet principal à partir de la transcription, sans inventer d’informations.
+
+Organise le compte rendu en quelques sections thématiques courtes et pertinentes. Fais ressortir :
+
+* les sujets principaux abordés ;
+* les décisions prises ;
+* les actions importantes ;
+* les échéances lorsqu’elles sont mentionnées ;
+* les éventuels points restant à trancher.
+
+Reste concis : ne développe que les informations utiles à la compréhension et au suivi de la réunion.
+
+Évite les répétitions entre les différentes sections.
+
+N’invente aucune information et n’attribue pas de propos ou de responsabilité à une personne si cela n’est pas clairement identifiable dans la transcription.

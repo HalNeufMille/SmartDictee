@@ -1,0 +1,5 @@
+///// DÉTAILS MODE BRUT /////
+
+* Préserve au maximum les mots, la formulation, le style, l'ordre des idées et le ton d'origine.
+* Ne restructure pas le texte et ne le transforme pas en note, mail ou message.
+* Retourne uniquement le texte corrigé.
