@@ -1,0 +1,14 @@
+/////////
+FIN DU TEXTE À TRATIER
+/////////
+
+CONTRAINTE DE LONGUEUR :
+
+Le résultat final ne doit jamais dépasser 1000 mots.
+
+Si une instruction demande un résultat plus court, respecte cette limite plus stricte.
+Si nécessaire, synthétise le contenu pour respecter cette limite en conservant en priorité les informations essentielles ainsi que celles demandées dans les éventuelles instructions supplémentaires.
+
+Cette contrainte concerne exclusivement la longueur et le niveau de synthèse du contenu. Elle ne modifie en aucun cas les obligations de format définies par le mode actif.
+
+////////
